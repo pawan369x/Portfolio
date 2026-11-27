@@ -454,21 +454,21 @@ export default function Home() {
               </div>
             </div>
 
-            {/* 2. Local Bir (Gamma) - NEW IMAGE HERE */}
+            {/* 2. Jeet Enterprises */}
             <div className="adv-card" data-aos="fade-up" data-aos-delay="200">
               <div className="img-wrapper">
-                <div className="tech-badge">React</div>
-                <img src="https://images.unsplash.com/photo-1518557984649-7b161c230cfa?q=80&w=800&auto=format&fit=crop" alt="Local Bir Gamma Paragliding" />
+                <div className="tech-badge">Business</div>
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop" alt="Jeet Enterprises" />
                 <div className="img-overlay"></div>
               </div>
               <div className="card-content">
                 <div style={{ fontSize: '12px', color: '#00ff88', marginBottom: '8px', fontWeight: '600' }}>
                   <span className="live-dot"></span> LIVE PROJECT
                 </div>
-                <h4 className="card-title">Local Bir (Gamma)</h4>
-                <p className="card-desc">Premium tourism guide for Bir Billing with specialized booking flows and local activity discovery.</p>
-                <a href="https://localbir-gamma.vercel.app" target="_blank" rel="noopener noreferrer" className="card-btn">
-                  Live Preview <i className="fa-solid fa-arrow-right"></i>
+                <h4 className="card-title">Jeet Enterprises</h4>
+                <p className="card-desc">A professional business website built for Jeet Enterprises with modern UI and seamless user experience.</p>
+                <a href="https://www.jeetenterprices.com/" target="_blank" rel="noopener noreferrer" className="card-btn">
+                  Visit Site <i className="fa-solid fa-arrow-right"></i>
                 </a>
               </div>
             </div>
@@ -492,21 +492,21 @@ export default function Home() {
                 </a>
               </div>
             </div>
-            {/* 4. Ratnamani Dashboard */}
+            {/* 4. Buildiff Website */}
             <div className="adv-card" data-aos="fade-up" data-aos-delay="400">
               <div className="img-wrapper">
-                <div className="tech-badge">Dashboard</div>
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Ratnamani Dashboard Analytics" />
+                <div className="tech-badge">Fitness</div>
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop" alt="Buildiff Gym" />
                 <div className="img-overlay"></div>
               </div>
               <div className="card-content">
                 <div style={{ fontSize: '12px', color: '#00ff88', marginBottom: '8px', fontWeight: '600' }}>
                   <span className="live-dot"></span> LIVE PROJECT
                 </div>
-                <h4 className="card-title">Ratnamani ERP</h4>
-                <p className="card-desc">Complex industrial dashboard developed for real-time inventory and management.</p>
-                <a href="https://www.ratnamanieshop.com/" target="_blank" rel="noopener noreferrer" className="card-btn">
-                  Check Dashboard <i className="fa-solid fa-arrow-right"></i>
+                <h4 className="card-title">Buildiff</h4>
+                <p className="card-desc">A modern gym & fitness website with dynamic design, workout plans, and membership booking features.</p>
+                <a href="https://buildiff-website.vercel.app/" target="_blank" rel="noopener noreferrer" className="card-btn">
+                  View Site <i className="fa-solid fa-arrow-right"></i>
                 </a>
               </div>
             </div>
@@ -530,21 +530,21 @@ export default function Home() {
               </div>
             </div>
 
-            {/* 6. Woodtech Furniture */}
+            {/* 6. Bir Billing Guide */}
             <div className="adv-card" data-aos="fade-up" data-aos-delay="600">
               <div className="img-wrapper">
-                <div className="tech-badge">3D UI</div>
-                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800&auto=format&fit=crop" alt="Woodtech Modern Furniture" />
+                <div className="tech-badge">Tourism</div>
+                <img src="https://images.unsplash.com/photo-1518557984649-7b161c230cfa?q=80&w=800&auto=format&fit=crop" alt="Bir Billing Guide Paragliding" />
                 <div className="img-overlay"></div>
               </div>
               <div className="card-content">
                 <div style={{ fontSize: '12px', color: '#00ff88', marginBottom: '8px', fontWeight: '600' }}>
                   <span className="live-dot"></span> LIVE PROJECT
                 </div>
-                <h4 className="card-title">Woodtech Furniture</h4>
-                <p className="card-desc">Modern furniture e-commerce website featuring high-quality product displays and 3D views.</p>
-                <a href="https://www.woodtechfurniture.in/" target="_blank" rel="noopener noreferrer" className="card-btn">
-                  Visit Experience <i className="fa-solid fa-arrow-right"></i>
+                <h4 className="card-title">Bir Billing Guide</h4>
+                <p className="card-desc">Complete travel & tourism guide for Bir Billing — the paragliding capital of India, with local insights and booking info.</p>
+                <a href="https://www.birbillingguide.com/" target="_blank" rel="noopener noreferrer" className="card-btn">
+                  Explore Guide <i className="fa-solid fa-arrow-right"></i>
                 </a>
               </div>
             </div>
